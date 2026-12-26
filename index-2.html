@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Cup | Sehat, Kuat, Berbakat</title>
+    <style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero {
+   background:
+    linear-gradient(rgba(24, 224, 158, 0.55), rgba(0, 0, 0, 0.55)),
+    url("gambar.jpg") center / cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+        body {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.60)),
+    url("bg tournamen.jpeg") center / cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Navigasi */
+header {
+background-color: #0d9488; /* Warna hijau toska bernuansa klinik */
+color: white;
+padding: 1rem 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+font-size: 1.5rem;
+font-weight: bold;
+letter-spacing: 1px;
+}
+
+.logo span {
+color: #ccfbf1;
+font-weight: normal;
+font-size: 1rem;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 1.5rem;
+font-weight: 500;
+transition: opacity 0.3s;
+}
+
+nav a:hover {
+opacity: 0.8;
+}
+
+
+
+/* Bagian Hero / Banner Utama */
+.hero {
+background: linear-gradient(135deg, #0e201f 0%, #2ee4ad 100%);
+color: white;
+text-align: center;
+padding: 5rem 1.5rem;
+}
+
+.hero h1 {
+font-size: 3.5rem;
+letter-spacing: 2px;
+margin-bottom: 0.5rem;
+}
+
+.hero .tagline {
+font-size: 1.5rem;
+font-style: italic;
+color: #ccfbf1;
+margin-bottom: 1.5rem;
+}
+
+.hero p {
+max-width: 600px;
+margin: 0 auto 2rem auto;
+font-size: 1.1rem;
+}
+
+.btn {
+display: inline-block;
+background-color: #f59e0b;
+color: #1f2937;
+padding: 0.8rem 2rem;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+font-size: 1rem;
+transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #d97706;
+transform: translateY(-2px);
+}
+
+/* Bagian Informasi & Layanan Medis */
+.container {
+max-width: 1100px;
+margin: 0 auto;
+padding: 4rem 1.5rem;
+}
+
+.section-title {
+text-align: center;
+font-size: 2rem;
+color: #0f766e;
+margin-bottom: 2.5rem;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 1.5rem;
+}
+
+.card {
+background: white;
+padding: 2rem;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+border-top: 4px solid #0d9488;
+text-align: center;
+}
+
+.card h3 {
+margin-bottom: 1rem;
+color: #115e59;
+}
+
+/* Bagian Sponsor */
+.sponsors {
+background-color: rgb(114, 240, 208);
+padding: 2rem 2rem;
+text-align: center;
+border-top: px solid #0a64da;
+border-bottom: 2px solid #0adbbf;
+}
+
+.sponsor-list {
+display: block;
+justify-content:last baseline;
+flex: none;
+gap: 0rem
+}
+
+
+
+
+    .sponsor-box {
+padding: 1rem 2rem;
+border-radius: 8px;
+font-weight: bold;
+color: #475569;
+}
+
+/* Strip Kontak Darurat Medis */
+.emergency-strip {
+background-color: #dc2626;
+color: white;
+text-align: center;
+padding: 1.2rem 0.8rem;
+font-weight: bold;
+font-size: 1rem;
+}
+
+/* Footer */
+footer {
+background-color: #1e293b;
+color: #cbd5e1;
+text-align: center;
+padding: 1.5rem;
+ font-size: 0.9rem;
+}
+
+/* Responsif untuk Layar HP */
+@media (max-width: 600px) {
+header {
+flex-direction: column;
+text-align: center;
+}
+nav {
+margin-top: 0.8rem;
+}
+nav a {
+margin: 0 0.7rem;
+}
+.hero h1 {
+font-size: 2.5rem;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navigasi -->
+<header>
+<div class="logo">MULTI CUP 2027 <span>| Bersama KINIK MEDIKA NANGGUNG</span></div>
+<nav>
+<a href="#tentang">Tentang</a>
+<a href="#sponsor">Sponsor</a>
+<a href="#contact">Medsos</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<h1>MULTI CUP</h1>
+<p class="tagline">"Sehat, Kuat, Juara."</p>
+<p>Turnamen olahraga bola volly, yuk jadi bagian dari acara ini, MULTI CUP 2027, di tahun yang baru tunjukan kemampuanmu, Junjung sportivitas yang tinggi dan raih prestasi.</p>
+<a href="https://wa.me/6285817723807" target="_blank" rel="noopener noreferrer">Daftar Tim Sekarang</a>
+</section>
+
+<!-- Informasi Utama -->
+<section id="tentang" class="container">
+<h2 class="section-title">Informasi Turnamen</h2>
+<div class="cards">
+<div class="card">
+<h3>Jadwal & Lokasi</h3>
+<p><strong>Tanggal:</strong> 23-24 januari 2027 </p>
+<p><strong>Waktu:</strong> 08.00 WIB - Selesai</p>
+<p><strong>Tempat:</strong> LAP.Klinik Medika Nanggung 
+    </p>
+</div>
+<div class="card" id="medis">
+<h3>Dukungan Medis & UMKM</h3>
+<p><strong>KLINIKMEDIKA NANGGUNG. UMKM TERSEDIA DI SAMPING PALKIRAN MOTOR & MOBIL</strong>.</p>
+</div>
+<div class="card">
+<h3>Kategori & Hadiah</h3>
+<p>Terbuka untuk tim umum & komunitas. Dapatkan piala, sertifikat, uang pembinaan yang total nya RP15.000.000.</p>
+</div>
+</div>
+</section>
+
+<!-- Sponsor & Mitra -->
+<section id="sponsor" class="sponsors">
+<h2 class="section-title" style="margin-bottom: 1rem;">Sponsorhip</h2>
+<div class="sponsor-list">
+<div class="sponsor-box">KLINIK MEDIKA NANGGUNG</div>
+<div class="sponsor-box">KEC.NANGGUNG</div>
+<div class="sponsor-box">DS.PARAKAN MUNCANG</div>
+<div class="sponsor-box">KOK KEC.NANGGUNG</div>
+</div>
+</section>
+
+<!-- Kontak Darurat Medis -->
+<section id="contact" class="emergency-strip">
+ isntagram | tiktok :
+<a href="https://www.instagram.com/flamboyan_vollyclub?cnvx=MTdpdWNxZmdpMXQxNA==" target="_blank" rel="noopener noreferrer">@flamboyan_vollyclub </a>| <a href="https://www.tiktok.com/@flamboyanvollyballclub?_r=1&_t=ZS-9CXhUYhpJvF" target="_blank" rel="noopener noreferrer">@flamboyanvollyballclub</a>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; Multi Cup 2026 &bull; Didukung oleh KlinikMedika Nanggung. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
